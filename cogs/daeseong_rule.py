@@ -15,10 +15,10 @@ class DSRule(commands.Cog):
     @app_commands.command(name="머성강령", description="머성생활 행동강령")
     async def show_task(self, interaction: discord.Interaction):
         embed = discord.Embed(title="🫡 머성생활 행동강령", color=discord.Color.purple())
-        embed.add_field(name="1️⃣", value="정치 드립을 치지 않는다.")
-        embed.add_field(name="2️⃣", value="여캠, 인방 드립을 치지 않는다.")
-        embed.add_field(name="3️⃣", value="헛소리를 치지 않는다.")
-        embed.add_field(name="4️⃣", value="자기만 아는 드립을 치지 않는다.")
+        embed.add_field(name="1️⃣", value="정치 드립을 치지 않는다.", inline=False)
+        embed.add_field(name="2️⃣", value="여캠, 인방 드립을 치지 않는다.", inline=False)
+        embed.add_field(name="3️⃣", value="헛소리를 치지 않는다.", inline=False)
+        embed.add_field(name="4️⃣", value="자기만 아는 드립을 치지 않는다.", inline=False)
         try:
             await interaction.response.send_message(embed=embed)
         except Exception as e:
